@@ -11,11 +11,11 @@
 | `ROADMAP.md` | Planned and possible work |
 | `CONTRIBUTORS.md` | How changes, versions and releases are handled |
 | `scripts/` | The release scripts |
-| `en/docs/guides/` | Step-by-step guides |
+| `lang/en/docs/guides/` | Step-by-step guides |
 
 ## Releases
 
-Releases are cut and published with the scripts in `scripts/`, as described in [Cut and Publish a Release](en/docs/guides/releases/cut-and-publish-a-release.md).
+Releases are cut and published with the scripts in `scripts/`, as described in [Cut and Publish a Release](lang/en/docs/guides/releases/cut-and-publish-a-release.md).
 
 ## License
 

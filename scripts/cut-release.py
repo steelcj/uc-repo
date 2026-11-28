@@ -12,7 +12,7 @@ This script owns the release ceremony only. Version arithmetic stays in
 bump-version.py, which this script calls rather than reimplements, so
 there is exactly one place that computes "what's the next version."
 
-Document versions under en/docs/ are independent of the repository
+Document versions under lang/en/docs/ are independent of the repository
 version, per CONTRIBUTORS.md, and are never touched here. The only
 content this script writes is mechanical: renaming CHANGELOG.md's
 `## [Unreleased]` heading into a dated `## [X.Y.Z] - YYYY-MM-DD` heading
