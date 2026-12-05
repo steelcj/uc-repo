@@ -5,6 +5,3 @@ All notable changes to this repository are recorded here, in the format of [Keep
 Write entries in the Unreleased section below as work happens. `scripts/cut-release.py` turns that section into a dated version section when a release is cut.
 
 ## [Unreleased]
-
-* updated .gitignore
-* updated lang/docs/sessions/README.md to include session file names with AI collaborators name and version 

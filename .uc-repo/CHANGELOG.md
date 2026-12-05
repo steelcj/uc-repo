@@ -1,5 +1,10 @@
 # uc-repo Changelog
 
+## [0.2.1] - 2026-12-05
+
+* updated .gitignore
+* updated lang/en/docs/sessions/README.md to include session file names with AI collaborators name and version
+
 ## [0.2.0] - 2026-11-28
 
 ### Language roots moved into `lang/`
